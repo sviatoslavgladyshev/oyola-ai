@@ -29,8 +29,7 @@ const getRapidApiKey = () => {
 };
 
 const getAttomApiKey = () => {
-  return process.env.ATTOM_API_KEY ||
-    "REDACTED_ATTOM_API_KEY";
+  return process.env.ATTOM_API_KEY || "";
 };
 
 const getGoogleOAuthClientId = () => {
